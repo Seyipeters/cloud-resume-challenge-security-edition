@@ -1,0 +1,1 @@
+document.getElementById("visitor-count").textContent = "coming soon";
